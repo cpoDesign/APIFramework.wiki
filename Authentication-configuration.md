@@ -24,4 +24,12 @@ var sample = new ApiWrapper()
     .SetBaseUrl("http://testingendpoint/api/")
     .SetBasicAuthentication("Basic VGVBaRRlD3Q6bkQ2NGxXVjZraDAw")
 ```
+### Replacing authentication encryption implementation
 
+If there is a need to update the implementation for encryption the method **OverrideUserAuthenticationEncryption** can be used.
+
+```c#
+      var sample = new ApiWrapper()
+                .OverrideUserAuthenticationEncryption(new TestEncryption())
+                .SetBasicAuthentication("user", "password");
+```
