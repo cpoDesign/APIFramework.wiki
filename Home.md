@@ -1,4 +1,3 @@
-# ZEN of API framework
 This library is intended to create a lightweight and simple implementation to make API calls.
 
 # User guide
