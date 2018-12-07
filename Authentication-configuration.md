@@ -14,7 +14,7 @@ var sample = new ApiWrapper()
 
 ```
 
-## 1. Ready to pass into the authentication header
+## 2. Ready to pass into the authentication header
 In order to provide the authentication, you will have already generated an authentication header.
 The intention for usage is to generate and store authentication information outside of the application, like an Azure Key Vault without any interaction.
 
